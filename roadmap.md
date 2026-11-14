@@ -59,3 +59,4 @@
 
 ## Pending
 - [ ] Publish so the new pages and metadata reach the live address
+- [x] Fix only the selected critical dependency finding, then run a fresh security scan and build check
