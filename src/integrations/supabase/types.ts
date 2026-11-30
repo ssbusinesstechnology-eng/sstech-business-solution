@@ -133,6 +133,39 @@ export type Database = {
         }
         Relationships: []
       }
+      employee_access_requests: {
+        Row: {
+          decided_at: string | null
+          decided_by: string | null
+          email: string
+          full_name: string
+          id: string
+          job_title: string
+          status: string
+          submitted_at: string
+        }
+        Insert: {
+          decided_at?: string | null
+          decided_by?: string | null
+          email: string
+          full_name: string
+          id?: string
+          job_title: string
+          status?: string
+          submitted_at?: string
+        }
+        Update: {
+          decided_at?: string | null
+          decided_by?: string | null
+          email?: string
+          full_name?: string
+          id?: string
+          job_title?: string
+          status?: string
+          submitted_at?: string
+        }
+        Relationships: []
+      }
       portfolio_items: {
         Row: {
           caption: string | null
@@ -432,6 +465,7 @@ export type Database = {
           created_at: string
           display_name: string | null
           email: string | null
+          job_title: string | null
           updated_at: string
           user_id: string
         }
@@ -439,6 +473,7 @@ export type Database = {
           created_at?: string
           display_name?: string | null
           email?: string | null
+          job_title?: string | null
           updated_at?: string
           user_id: string
         }
@@ -446,6 +481,7 @@ export type Database = {
           created_at?: string
           display_name?: string | null
           email?: string | null
+          job_title?: string | null
           updated_at?: string
           user_id?: string
         }

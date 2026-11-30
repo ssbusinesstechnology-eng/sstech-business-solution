@@ -196,7 +196,7 @@ function SiteFooter() {
           <ul className="mt-3 space-y-2 text-sm text-background/70">
             <li>
               <Link to="/admin" className="hover:text-accent">
-                Portfolio manager
+                Employee sign in
               </Link>
             </li>
           </ul>

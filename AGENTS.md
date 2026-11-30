@@ -18,3 +18,4 @@
 - The Services technology globe is browser-only, pauses outside the viewport, caps pixel density, and becomes static for reduced motion to protect mobile performance.
 
 - Store new images and downloadable files directly in public/ or src/assets; use /assets/ paths for public assets and never asset-manager pointers or /__l5e/ URLs, so deployments remain portable to Vercel.
+- Employee onboarding requests may be submitted publicly, but only an authenticated administrator may approve and invite staff; private workspace access depends on the separate user_roles grant.
